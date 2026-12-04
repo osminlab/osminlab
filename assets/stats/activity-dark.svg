@@ -50,8 +50,8 @@
 <path class="grow" style="animation-delay:300ms" d="M304.5,200.0 V155.2 Q304.5,151.2 308.5,151.2 H324.5 Q328.5,151.2 328.5,155.2 V200.0 Z" fill="#3987e5"/>
 <text class="small fade" style="animation-delay:600ms" x="316.5" y="145.2" text-anchor="middle">16.3</text>
 <text class="small" x="316.5" y="218" text-anchor="middle">Jul</text>
-<path class="grow" style="animation-delay:350ms" d="M349.5,200.0 V105.9 Q349.5,101.9 353.5,101.9 H369.5 Q373.5,101.9 373.5,105.9 V200.0 Z" fill="#3987e5"/>
-<text class="small fade" style="animation-delay:650ms" x="361.5" y="95.9" text-anchor="middle">32.8</text>
+<path class="grow" style="animation-delay:350ms" d="M349.5,200.0 V137.3 Q349.5,133.3 353.5,133.3 H369.5 Q373.5,133.3 373.5,137.3 V200.0 Z" fill="#3987e5"/>
+<text class="small fade" style="animation-delay:650ms" x="361.5" y="127.3" text-anchor="middle">22.3</text>
 <text class="small" x="361.5" y="218" text-anchor="middle">Aug</text>
 <path class="grow" style="animation-delay:400ms" d="M394.5,200.0 V94.0 Q394.5,90.0 398.5,90.0 H414.5 Q418.5,90.0 418.5,94.0 V200.0 Z" fill="#3987e5"/>
 <text class="value fade" style="animation-delay:700ms" x="406.5" y="84.0" text-anchor="middle">36.8</text>
@@ -59,8 +59,8 @@
 <path class="grow" style="animation-delay:450ms" d="M439.5,200.0 V157.2 Q439.5,153.2 443.5,153.2 H459.5 Q463.5,153.2 463.5,157.2 V200.0 Z" fill="#3987e5"/>
 <text class="small fade" style="animation-delay:750ms" x="451.5" y="147.2" text-anchor="middle">15.7</text>
 <text class="small" x="451.5" y="218" text-anchor="middle">Oct</text>
-<path class="grow" style="animation-delay:500ms" d="M484.5,200.0 V182.5 Q484.5,178.5 488.5,178.5 H504.5 Q508.5,178.5 508.5,182.5 V200.0 Z" fill="#3987e5"/>
-<text class="small fade" style="animation-delay:800ms" x="496.5" y="172.5" text-anchor="middle">7.2</text>
+<path class="grow" style="animation-delay:500ms" d="M484.5,200.0 V186.1 Q484.5,182.1 488.5,182.1 H504.5 Q508.5,182.1 508.5,186.1 V200.0 Z" fill="#3987e5"/>
+<text class="small fade" style="animation-delay:800ms" x="496.5" y="176.1" text-anchor="middle">6.0</text>
 <text class="small" x="496.5" y="218" text-anchor="middle">Nov</text>
 <path class="grow" style="animation-delay:550ms" d="M529.5,200.0 V186.1 Q529.5,182.1 533.5,182.1 H549.5 Q553.5,182.1 553.5,186.1 V200.0 Z" fill="#3987e5"/>
 <text class="small fade" style="animation-delay:850ms" x="541.5" y="176.1" text-anchor="middle">6.0</text>
@@ -81,8 +81,8 @@
 <path class="grow" style="animation-delay:200ms" d="M729.9,200.0 V121.5 Q729.9,117.5 733.9,117.5 H743.9 Q747.9,117.5 747.9,121.5 V200.0 Z" fill="#3987e5"/>
 <text class="small fade" style="animation-delay:500ms" x="738.9" y="111.5" text-anchor="middle">3.0</text>
 <text class="small" x="738.9" y="218" text-anchor="middle">Fri</text>
-<path class="grow" style="animation-delay:250ms" d="M760.7,200.0 V94.0 Q760.7,90.0 764.7,90.0 H774.7 Q778.7,90.0 778.7,94.0 V200.0 Z" fill="#3987e5"/>
-<text class="value fade" style="animation-delay:550ms" x="769.7" y="84.0" text-anchor="middle">4.0</text>
+<path class="grow" style="animation-delay:250ms" d="M760.7,200.0 V107.8 Q760.7,103.8 764.7,103.8 H774.7 Q778.7,103.8 778.7,107.8 V200.0 Z" fill="#3987e5"/>
+<text class="small fade" style="animation-delay:550ms" x="769.7" y="97.8" text-anchor="middle">3.5</text>
 <text class="small" x="769.7" y="218" text-anchor="middle">Sat</text>
 <path class="grow" style="animation-delay:300ms" d="M791.6,200.0 V149.0 Q791.6,145.0 795.6,145.0 H805.6 Q809.6,145.0 809.6,149.0 V200.0 Z" fill="#3987e5"/>
 <text class="small fade" style="animation-delay:600ms" x="800.6" y="139.0" text-anchor="middle">2.0</text>
